@@ -46,7 +46,7 @@ Category to add to each upload. Note this will only be added if the image is new
 it will not be added if you are uploading a new revision of an existing image using
 the --force switch.
 
-Note that you can also add categories by using the --content switch, and placing [[Category: My Category]] tags at the bottom of the content file. You will need to use this method if you
+Note that you can also add categories by using the --content switch, and placing `[[Category: My Category]]` tags at the bottom of the content file. You will need to use this method if you
 want to specify more than one category.
 
 Example: `UploadFiles --category "My Category" ...`
@@ -132,7 +132,7 @@ This is the content to use by default if when neither the --content or --noconte
 Use \n to start a new line.
 
 ### WaitFiles
-This is the default to use if --wait-files is not specified. Set to 0 to disble waiting, 
+This is the default to use if --wait-files is not specified. Set to 0 to disable waiting, 
 though read the note below first.
 
 ### WaitTime
