@@ -94,7 +94,7 @@ Number of seconds to wait after every --wait-files are uploaded.
 Example: `UploadFiles --wait-time 120 ...`
 
 ### --help
-Display help. If specified the all other switches and parameters will be ignored.
+Display help. If specified then all other switches and parameters will be ignored.
 
 ### --version
 Display version information.
@@ -159,8 +159,8 @@ Vivamus posuere maximus sapien, vel convallis eros bibendum et. Nam varius orci
 nec urna.
 == License ==
 {{{{CC-BY-SA}}
-[[Catgory: Foobar image]]
-[[Catgory: Another Category]]
+[[Category: Foobar image]]
+[[Category: Another Category]]
 
 ```
 
